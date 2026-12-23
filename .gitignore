@@ -1,0 +1,32 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Rahasia dan konfigurasi lokal — jangan pernah di-commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+token.json
+secrets/
+
+# Cadangan dan file sementara
+*.bak
+*.tmp
+*.log
+tmp/
+backup/
+
+# Hasil ekspor alat SEO yang berisi data akun
+exports-private/
+data-pribadi/
