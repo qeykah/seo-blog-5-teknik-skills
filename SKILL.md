@@ -191,3 +191,13 @@ Setiap laporan akhir wajib memuat:
 - hal yang membutuhkan akses atau persetujuan.
 
 Jangan mengarang hasil. Jika gagal, jelaskan penyebab yang diketahui, dampaknya, dan alternatif nyata berikutnya.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah visual pendukung artikel yang ringan dan tidak merusak kecepatan halaman.
+Urutan pilihan awalnya adalah D3 lalu anime.js.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Animasi bukan pengganti isi dan bukan trik SEO. Jaga Core Web Vitals aksesibilitas teks alternatif dan pilihan gerak dikurangi. Jangan memasang library besar hanya untuk hiasan.

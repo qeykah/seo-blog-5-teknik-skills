@@ -105,3 +105,11 @@ Repo ini adalah panduan kerja, bukan jaminan peringkat. Hasil SEO bergantung pad
 ## Lisensi penggunaan
 
 Gunakan, salin, dan sesuaikan isi repo ini untuk kebutuhan blog Anda. Pertahankan prinsip kejujuran status, anti-plagiat, dan jalur Off-Page yang sah saat membagikannya kembali.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk visual pendukung artikel yang ringan dan tidak merusak kecepatan halaman.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.
